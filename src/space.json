@@ -1,0 +1,8 @@
+{
+  "description": "An image prompt studio space with dropdowns and sliders for character, outfit, expression, pose, background and style.",
+  "entry": "client/dist/index.html",
+  "name": "Image Studio 提示词工房",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "image-studio-ti-shi-ci-gong-fang"
+}
